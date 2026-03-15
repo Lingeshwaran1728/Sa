@@ -70,6 +70,7 @@ END
 
 
 
+![alt text](ADDOT.png)
 
 
 
@@ -127,6 +128,11 @@ END
 
 ## OUTPUT SCREEN FROM MASM SOFTWARE
 
+
+![alt text](sub.png)
+
+
+
 ## 3. MULTIPLICATION
 
 #### Algorithm
@@ -175,6 +181,11 @@ END
 
 ## OUTPUT SCREEN FROM MASM SOFTWARE
 
+
+![alt text](mul.png)
+
+
+
 ## 4. DIVISION
 
 #### Algorithm
@@ -218,6 +229,10 @@ END
 
 ---
 ## OUTPUT FROM MASM SOFTWARE
+
+
+
+![alt text](div.png)
 
 
 
